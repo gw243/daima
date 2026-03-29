@@ -1,0 +1,30 @@
+[
+  {
+    "school_id": 1,
+    "num_students": 170,
+    "num_samples": 170,
+    "train_samples": 136,
+    "test_samples": 34
+  },
+  {
+    "school_id": 2,
+    "num_students": 609,
+    "num_samples": 609,
+    "train_samples": 487,
+    "test_samples": 122
+  },
+  {
+    "school_id": 3,
+    "num_students": 216,
+    "num_samples": 216,
+    "train_samples": 172,
+    "test_samples": 44
+  },
+  {
+    "school_id": 4,
+    "num_students": 379,
+    "num_samples": 379,
+    "train_samples": 303,
+    "test_samples": 76
+  }
+]

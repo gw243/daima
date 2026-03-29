@@ -1,0 +1,146 @@
+{
+  "model_version": "FairKT-v0.3.2",
+  "last_updated": "2026-03-29 14:06",
+  "student_count": 609,
+  "cluster_count": 2,
+  "group_count": 2,
+  "performance": {
+    "auc": 0.739,
+    "acc": 0.6928,
+    "loss": 1.6058
+  },
+  "fairness": {
+    "individual": 0.9155,
+    "group": 0.9155,
+    "overall": 0.9155,
+    "risk_level": "low"
+  },
+  "risk_summary": {
+    "flagged_students": 1,
+    "flagged_clusters": 0,
+    "flagged_groups": 0,
+    "pending_cases": 1
+  },
+  "trend": [
+    {
+      "round": "R1",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R2",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R3",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R4",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R5",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R6",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R7",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R8",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R9",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R10",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R11",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R12",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R13",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R14",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R15",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R16",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R17",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R18",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R19",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    },
+    {
+      "round": "R20",
+      "individual": 0.0,
+      "group": 0.0,
+      "overall": 0.0
+    }
+  ]
+}

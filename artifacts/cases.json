@@ -1,0 +1,104 @@
+{
+  "total": 11,
+  "items": [
+    {
+      "case_id": "C-I-001",
+      "type": "individual",
+      "target_id": "S0320",
+      "target_name": "S0320",
+      "reason": "与相似学习者相比预测偏差较大",
+      "severity": "high",
+      "status": "pending"
+    },
+    {
+      "case_id": "C-I-002",
+      "type": "individual",
+      "target_id": "S0108",
+      "target_name": "S0108",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-003",
+      "type": "individual",
+      "target_id": "S0167",
+      "target_name": "S0167",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-004",
+      "type": "individual",
+      "target_id": "S0274",
+      "target_name": "S0274",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-005",
+      "type": "individual",
+      "target_id": "S0477",
+      "target_name": "S0477",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-006",
+      "type": "individual",
+      "target_id": "S0197",
+      "target_name": "S0197",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-007",
+      "type": "individual",
+      "target_id": "S0586",
+      "target_name": "S0586",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-008",
+      "type": "individual",
+      "target_id": "S0147",
+      "target_name": "S0147",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-009",
+      "type": "individual",
+      "target_id": "S0205",
+      "target_name": "S0205",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-I-010",
+      "type": "individual",
+      "target_id": "S0282",
+      "target_name": "S0282",
+      "reason": "与相似学习者存在一定预测偏差",
+      "severity": "medium",
+      "status": "processing"
+    },
+    {
+      "case_id": "C-C-001",
+      "type": "cluster",
+      "target_id": "C2",
+      "target_name": "基础薄弱波动型",
+      "reason": "该类型学生平均个体公平性偏低",
+      "severity": "medium",
+      "status": "processing"
+    }
+  ]
+}

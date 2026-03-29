@@ -1,0 +1,35 @@
+{
+  "total": 2,
+  "items": [
+    {
+      "group_id": "female",
+      "group_name": "female",
+      "size": 304,
+      "avg_mastery": 0.4005,
+      "avg_prediction": 0.3859,
+      "avg_individual_fairness": 0.9107,
+      "auc": 0.8156,
+      "acc": 0.7535,
+      "tpr": 0.5851,
+      "fpr": 0.1453,
+      "parity_gap": 0.0025,
+      "group_fairness": 0.9107,
+      "risk_level": "low"
+    },
+    {
+      "group_id": "male",
+      "group_name": "male",
+      "size": 305,
+      "avg_mastery": 0.4014,
+      "avg_prediction": 0.386,
+      "avg_individual_fairness": 0.9203,
+      "auc": 0.8158,
+      "acc": 0.7528,
+      "tpr": 0.5801,
+      "fpr": 0.1399,
+      "parity_gap": 0.0025,
+      "group_fairness": 0.9203,
+      "risk_level": "low"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "total": 2,
+  "items": [
+    {
+      "cluster_id": "C2",
+      "cluster_name": "基础薄弱波动型",
+      "size": 14,
+      "gender_distribution": {
+        "male": 0.5714,
+        "female": 0.4286
+      },
+      "avg_mastery": 0.4279,
+      "avg_individual_fairness": 0.4872,
+      "top_weak_skills": [
+        "skill_51",
+        "skill_39",
+        "skill_23"
+      ],
+      "top_strong_skills": [
+        "skill_56",
+        "skill_41",
+        "skill_25"
+      ],
+      "risk_level": "medium"
+    },
+    {
+      "cluster_id": "C3",
+      "cluster_name": "基础薄弱波动型",
+      "size": 595,
+      "gender_distribution": {
+        "male": 0.4992,
+        "female": 0.5008
+      },
+      "avg_mastery": 0.4003,
+      "avg_individual_fairness": 0.9256,
+      "top_weak_skills": [
+        "skill_39",
+        "skill_51",
+        "skill_17"
+      ],
+      "top_strong_skills": [
+        "skill_6",
+        "skill_11",
+        "skill_4"
+      ],
+      "risk_level": "low"
+    }
+  ]
+}
